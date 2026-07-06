@@ -1,0 +1,13 @@
+Copyright © 2026
+
+You are allowed to:
+
+* Use this template for personal projects.
+* Use this template for commercial projects.
+* Modify the source code.
+
+You are NOT allowed to:
+
+* Resell or redistribute this template.
+* Publish the source code as your own product.
+* Share the original source files publicly.
